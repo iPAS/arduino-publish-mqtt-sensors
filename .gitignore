@@ -1,0 +1,5 @@
+build
+src/config.h
+tools/esp32
+.vscode/c_cpp_properties.json
+

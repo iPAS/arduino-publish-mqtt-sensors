@@ -1,0 +1,9 @@
+services:
+  mosquitto-test:
+    image: eclipse-mosquitto:2.1.1-alpine
+    container_name: mosquitto-test
+    ports:
+      - '1883:1883'
+    volumes:
+      - ./mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+    restart: unless-stopped

@@ -21,7 +21,7 @@ function make_version () {
     echo "$(git describe --tags 2>/dev/null), $(git describe --all --long)"
 }
 
-version_file="$(currentpos)/../Main/version.h"
+version_file="$(currentpos)/../src/version.h"
 echo "#ifndef __VERSION_H__
 #define __VERSION_H__
 

@@ -2,7 +2,7 @@
 #define __VERSION_H__
 
 
-#define __GIT_SHA1_ID__ ", heads/master-0-gd071bba"
+#define __GIT_SHA1_ID__ ", heads/master-0-g8224858"
 
 
 #endif  // __GIT_SHA1_ID__

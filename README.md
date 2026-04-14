@@ -16,21 +16,27 @@ The development is based on VSCode and the extension [Arduino Community Edition]
 
 Please specify the MQTT broker information in `config.h` as an examples in `config.h.example`.
 
-### Module Connections
+Anyways, to generate `version.h` every commit, please link `pre-commit` inside `.git/hooks/` to `tools/git_update_version.sh` by
+
+```bash
+cd .git/hooks/
+ln -sf ../../tools/git_update_version.sh pre-commit
+```
+
+### Hardware Connections
 
 x
 
-### Firmware Installation
+### Firmware Operation
 
 x
 
-### How Firmware Work
+### Running MQTT Broker for Testing
 
-x
-
-### Running Script for the Test
-
-x
+```bash
+cd tools/mosquitto
+docker compose up
+```
 
 
 ## Resources

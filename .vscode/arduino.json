@@ -3,7 +3,7 @@
     "configuration": "PSRAM=disabled,FlashFreq=80,UploadSpeed=921600,DebugLevel=error",
     "port": "/dev/ttyUSB0",
     "output": "build",
-    "sketch": "src/Main.ino",
+    "sketch": "Main/Main.ino",
     "intelliSenseGen": "enable",
     "prebuild": "tools/occupy_port.sh ${VSCA_SERIAL} ${VSCA_BUILD_MODE}"
 }
